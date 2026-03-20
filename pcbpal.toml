@@ -1,0 +1,4 @@
+[project]
+name = "curve-tracer"
+version = "0.1.0"
+kicad_project = "curve-tracer.kicad_pro"

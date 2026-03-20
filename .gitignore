@@ -1,0 +1,38 @@
+# KiCad backup and autosave files
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+*~
+_autosave-*
+*.tmp
+\#auto_saved_files\#
+curve-tracer-backups/
+
+# KiCad lock files
+*.lck
+
+# KiCad generated/intermediate files
+fp-info-cache
+*.kicad_prl
+
+# Netlist files (regenerated from schematic)
+*.net
+
+# Gerber/fabrication outputs (uncomment if you want to track these)
+# gerbers/
+# fabrication/
+
+# BOM/position file outputs
+# bom/
+
+# 3D model cache
+3d-cache/
+
+# KiCad 5 legacy files (if not needed)
+# *.dcm
+# *.lib
+# fp-lib-table (uncomment if using project-local lib tables you don't want tracked)
+
+# OS files
+.DS_Store
+Thumbs.db

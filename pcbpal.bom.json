@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "79f7502b-7855-4790-8926-a39c16d34023",
+      "role": "-18V~-2.25V、2.25V~18V -40℃~+125℃ 1 10MHz 140dB 1mA 200nV/℃ 20V/us 2pA 36V 4.5V~36V 5.5nV/√Hz@1kHz 5pA 5uV 65mA EMI filter/RF suppression Rail-to-Rail Input, Rail-to-Rail Output SOT-23-5 Precision Op Amps ROHS",
+      "description": "-18V~-2.25V、2.25V~18V -40℃~+125℃ 1 10MHz 140dB 1mA 200nV/℃ 20V/us 2pA 36V 4.5V~36V 5.5nV/√Hz@1kHz 5pA 5uV 65mA EMI filter/RF suppression Rail-to-Rail Input, Rail-to-Rail Output SOT-23-5 Precision Op Amps ROHS",
+      "category": "other",
+      "manufacturer": "Texas Instruments",
+      "mpn": "OPA192IDBVR",
+      "sources": [
+        {
+          "supplier": "lcsc",
+          "part_number": "C139648",
+          "unit_price_usd": 0.8127,
+          "stock": 3815,
+          "last_checked": "2026-03-17T21:15:51.872Z"
+        }
+      ],
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_1809251741_Texas-Instruments-OPA192IDBVR_C139648.pdf",
+      "kicad_refs": [],
+      "alternates": [],
+      "status": "candidate",
+      "added": "2026-03-17T21:15:51.872Z",
+      "updated": "2026-03-17T21:15:51.872Z"
+    },
+    {
+      "id": "2e9814c7-d5c6-4f48-8a2d-88a354f021e2",
+      "role": "FB0603 SMT ROHS",
+      "description": "FB0603 SMT ROHS",
+      "category": "other",
+      "manufacturer": "JLCPCB Assembly",
+      "mpn": "BLM18PG601SN1D",
+      "sources": [
+        {
+          "supplier": "lcsc",
+          "part_number": "C9900168231",
+          "unit_price_usd": 0.0199,
+          "stock": 0,
+          "last_checked": "2026-03-17T21:44:01.726Z"
+        }
+      ],
+      "kicad_refs": [],
+      "alternates": [],
+      "status": "candidate",
+      "added": "2026-03-17T21:44:01.726Z",
+      "updated": "2026-03-17T21:44:01.726Z"
+    },
+    {
+      "id": "a70bd36b-0b22-4aa3-82c4-b77e02d3c69c",
+      "role": "-40℃~+125℃ 150nA 17V 2 3.5pF 5.25V 5A 6V ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection (TVS/ESD) ROHS",
+      "description": "-40℃~+125℃ 150nA 17V 2 3.5pF 5.25V 5A 6V ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection (TVS/ESD) ROHS",
+      "category": "other",
+      "manufacturer": "STMicroelectronics",
+      "mpn": "USBLC6-2SC6",
+      "sources": [
+        {
+          "supplier": "lcsc",
+          "part_number": "C7519",
+          "unit_price_usd": 0.0804,
+          "stock": 31468,
+          "last_checked": "2026-03-18T20:18:31.720Z"
+        }
+      ],
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2410121836_STMicroelectronics-USBLC6-2SC6_C7519.pdf",
+      "kicad_refs": [],
+      "alternates": [],
+      "status": "candidate",
+      "added": "2026-03-18T20:18:31.720Z",
+      "updated": "2026-03-18T20:18:31.720Z"
+    },
+    {
+      "id": "f3416509-d19d-48e1-95d7-45d29ff48a21",
+      "role": "-40℃~+85℃@(Ta) 1 1uA 200mA 3.3V 6V Fixed Over Current Protection Positive SOT-23-3L Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+      "category": "other",
+      "description": "-40℃~+85℃@(Ta) 1 1uA 200mA 3.3V 6V Fixed Over Current Protection Positive SOT-23-3L Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+      "manufacturer": "Torex Semicon",
+      "mpn": "XC6206P332MR-G",
+      "sources": [
+        {
+          "supplier": "lcsc",
+          "part_number": "C5446",
+          "stock": 704331,
+          "unit_price_usd": 0.0579,
+          "last_checked": "2026-03-18T21:05:39.737Z"
+        }
+      ],
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Torex-Semicon-XC6206P332MR-G_C5446.pdf",
+      "kicad_refs": [],
+      "alternates": [],
+      "status": "candidate",
+      "added": "2026-03-18T21:05:39.737Z",
+      "updated": "2026-03-18T21:05:39.737Z"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "board": {
+    "thickness_mm": 1.6,
+    "min_trace_mm": 0.127,
+    "min_space_mm": 0.127,
+    "min_drill_mm": 0.3,
+    "min_via_diameter_mm": 0.6,
+    "surface_finish": "enig"
+  },
+  "controlled_impedance": [],
+  "fabrication": {
+    "fab_house": "jlcpcb",
+    "quantity": 5,
+    "panelization": false,
+    "notes": []
+  }
+}
