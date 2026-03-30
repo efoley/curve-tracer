@@ -72,16 +72,16 @@
     {
       "id": "f3416509-d19d-48e1-95d7-45d29ff48a21",
       "role": "-40℃~+85℃@(Ta) 1 1uA 200mA 3.3V 6V Fixed Over Current Protection Positive SOT-23-3L Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
-      "category": "other",
       "description": "-40℃~+85℃@(Ta) 1 1uA 200mA 3.3V 6V Fixed Over Current Protection Positive SOT-23-3L Voltage Regulators - Linear, Low Drop Out (LDO) Regulators ROHS",
+      "category": "other",
       "manufacturer": "Torex Semicon",
       "mpn": "XC6206P332MR-G",
       "sources": [
         {
           "supplier": "lcsc",
           "part_number": "C5446",
-          "stock": 704331,
           "unit_price_usd": 0.0579,
+          "stock": 704331,
           "last_checked": "2026-03-18T21:05:39.737Z"
         }
       ],
@@ -91,6 +91,78 @@
       "status": "candidate",
       "added": "2026-03-18T21:05:39.737Z",
       "updated": "2026-03-18T21:05:39.737Z"
+    },
+    {
+      "id": "54329332-bff0-4964-aaaa-c5a3b3a96272",
+      "role": "10uF 25V decoupling/bulk cap for power rails (0805)",
+      "description": "10uF 25V X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS",
+      "category": "passive",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "mpn": "CL21A106KAYNNNE",
+      "sources": [
+        {
+          "supplier": "lcsc",
+          "part_number": "C15850",
+          "unit_price_usd": 0.0119,
+          "stock": 3620999,
+          "last_checked": "2026-03-24T18:22:14.129Z"
+        }
+      ],
+      "selection_notes": "JLCPCB basic library, Samsung X5R, 25V rated for 15V DC bias margin, /bin/bash.012, 3.6M stock",
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL21A106KAYNNNE_C15850.pdf",
+      "kicad_refs": [],
+      "alternates": [],
+      "status": "candidate",
+      "added": "2026-03-24T18:22:14.129Z",
+      "updated": "2026-03-24T18:22:14.129Z"
+    },
+    {
+      "id": "5875b7b5-c664-4a1a-9229-bbbded97da12",
+      "role": "15V bidirectional TVS for DUT protection",
+      "description": "-65℃~+150℃ 15V 16.4A@10/1000us 18.5V 1uA 24.4V 400W@10/1000us Bidirectional TVS DO-214AC(SMA) ESD and Surge Protection (TVS/ESD) ROHS",
+      "category": "diode",
+      "manufacturer": "MDD(Microdiode Semiconductor)",
+      "mpn": "SMAJ15CA",
+      "sources": [
+        {
+          "supplier": "lcsc",
+          "part_number": "C110044",
+          "unit_price_usd": 0.0184,
+          "stock": 85068,
+          "last_checked": "2026-03-24T19:51:31.066Z"
+        }
+      ],
+      "selection_notes": "SMAJ15CA, 15V standoff, 24.4V clamp, 400W surge, SMA package, well-stocked at /bin/bash.018",
+      "datasheet_url": "https://www.lcsc.com/datasheet/lcsc_datasheet_2407101109_MDD-Microdiode-Semiconductor-SMAJ15CA_C110044.pdf",
+      "kicad_refs": [],
+      "alternates": [],
+      "status": "candidate",
+      "added": "2026-03-24T19:51:31.066Z",
+      "updated": "2026-03-24T19:51:31.066Z"
+    },
+    {
+      "id": "4a7c1ede-e407-416b-861f-9861b5c1764f",
+      "role": "22uH power inductor for TPS61040 boost converter",
+      "category": "inductor",
+      "description": "1.3A 1A 225mΩ 22uH Magnetic Shielded Inductor ±20% SMD,4x4mm Power Inductors ROHS",
+      "manufacturer": "YJYCOIN",
+      "mpn": "YNR4030-220M",
+      "sources": [
+        {
+          "supplier": "lcsc",
+          "part_number": "C341013",
+          "stock": 24584,
+          "unit_price_usd": 0.0375,
+          "last_checked": "2026-03-24T22:31:48.591Z"
+        }
+      ],
+      "selection_notes": "YNR4030-220M, 1.3A Isat (>450mA TPS61040 peak switch current), shielded, 4x4mm, 225mΩ DCR, /bin/bash.038, 25k stock",
+      "datasheet_url": "https://wmsc.lcsc.com/wmsc/upload/file/pdf/v2/lcsc/2304140030_YJYCOIN-YNR4030-220M_C341013.pdf",
+      "kicad_refs": [],
+      "alternates": [],
+      "status": "candidate",
+      "added": "2026-03-24T22:31:48.591Z",
+      "updated": "2026-03-24T22:31:48.591Z"
     }
   ]
 }

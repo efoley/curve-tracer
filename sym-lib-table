@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "C341013")(type "KiCad")(uri ".pcbpal/kicad-libs/C341013.kicad_sym")(options "")(descr ""))
+)

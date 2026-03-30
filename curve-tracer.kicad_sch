@@ -4,146 +4,36 @@
 	(generator_version "9.0")
 	(uuid "d99b2e85-2921-4d86-8f40-f6a8ee203763")
 	(paper "A4")
-	(lib_symbols
-		(symbol "Device:C"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0.254)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(property "Reference" "C"
-				(at 0.635 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "C"
-				(at 0.635 -2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 0.9652 -3.81 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "Description" "Unpolarized capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_keywords" "cap capacitor"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(property "ki_fp_filters" "C_*"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(hide yes)
-				)
-			)
-			(symbol "C_0_1"
-				(polyline
-					(pts
-						(xy -2.032 0.762) (xy 2.032 0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.032 -0.762) (xy 2.032 -0.762)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "C_1_1"
-				(pin passive line
-					(at 0 3.81 270)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -3.81 90)
-					(length 2.794)
-					(name "~"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 222.25 62.23) (xy 229.87 62.23)
 		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0877ec6b-5daa-41f2-93dd-713acf53928f")
+	)
+	(wire
+		(pts
+			(xy 222.25 68.58) (xy 229.87 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "403d4c49-7020-4ea3-8b29-347243c9cf65")
+	)
+	(wire
+		(pts
+			(xy 185.42 49.53) (xy 195.58 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8eb817aa-13a7-40ab-8bc3-cff879b4f353")
 	)
 	(wire
 		(pts
@@ -165,77 +55,55 @@
 		)
 		(uuid "a68a281f-3ca3-47d2-b89d-02ad4a35f8bd")
 	)
-	(symbol
-		(lib_id "Device:C")
-		(at 19.05 176.53 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "09a814a3-2453-45e8-bd35-28c40fbd3e70")
-		(property "Reference" "C9"
-			(at 22.86 175.2599 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
+	(wire
+		(pts
+			(xy 185.42 35.56) (xy 195.58 35.56)
 		)
-		(property "Value" "4.7nF"
-			(at 22.86 177.7999 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Footprint" ""
-			(at 20.0152 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(uuid "bd964fde-c93e-4903-9c85-af17da4fe69b")
+	)
+	(wire
+		(pts
+			(xy 185.42 44.45) (xy 195.58 44.45)
 		)
-		(property "Datasheet" "~"
-			(at 19.05 176.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(property "Description" "Unpolarized capacitor"
-			(at 19.05 176.53 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
+		(uuid "c0cd0266-d699-4b3d-86dd-066b42c2e220")
+	)
+	(wire
+		(pts
+			(xy 185.42 46.99) (xy 195.58 46.99)
 		)
-		(pin "2"
-			(uuid "db0ccac8-f70f-4117-9b9a-d831125ef455")
+		(stroke
+			(width 0)
+			(type default)
 		)
-		(pin "1"
-			(uuid "19dc9210-8331-4d9a-8a77-15553d4b9b45")
+		(uuid "cb27011b-a0a1-40ab-baa2-600c8b478172")
+	)
+	(wire
+		(pts
+			(xy 185.42 33.02) (xy 195.58 33.02)
 		)
-		(instances
-			(project ""
-				(path "/d99b2e85-2921-4d86-8f40-f6a8ee203763"
-					(reference "C9")
-					(unit 1)
-				)
-			)
+		(stroke
+			(width 0)
+			(type default)
 		)
+		(uuid "cffbad30-9642-4083-9449-f7bfd237ef6a")
+	)
+	(wire
+		(pts
+			(xy 185.42 38.1) (xy 195.58 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f16a8a2d-a26c-4688-a839-abc2b8043d19")
 	)
 	(sheet
 		(at 109.22 27.94)
@@ -272,23 +140,13 @@
 			)
 		)
 		(pin "ISENSE_N" input
-			(at 185.42 41.91 0)
+			(at 185.42 44.45 0)
 			(uuid "12e8fc16-52b8-4f24-a311-ea4a01b3561d")
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-		(pin "USB_DP" bidirectional
-			(at 149.86 101.6 270)
-			(uuid "ffb3e8f8-5d61-4a22-ba8c-cf40760fadf0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 		(pin "BIAS_CTL" output
@@ -302,7 +160,7 @@
 			)
 		)
 		(pin "VSENSE" input
-			(at 185.42 52.07 0)
+			(at 185.42 49.53 0)
 			(uuid "260c5240-cfae-4a3b-9dae-72993531c8c8")
 			(effects
 				(font
@@ -312,7 +170,7 @@
 			)
 		)
 		(pin "ISENSE_P" input
-			(at 185.42 45.72 0)
+			(at 185.42 46.99 0)
 			(uuid "8205e130-ee02-41fe-904c-d56603f89f74")
 			(effects
 				(font
@@ -321,9 +179,9 @@
 				(justify right)
 			)
 		)
-		(pin "VSWEEP_CTL" output
+		(pin "SWEEP_CTL" output
 			(at 185.42 33.02 0)
-			(uuid "4574c045-7064-49ad-ad11-85c410d8eccc")
+			(uuid "e64873c3-5cfe-49b4-8a69-22800bd99117")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -331,9 +189,29 @@
 				(justify right)
 			)
 		)
-		(pin "USB_DM" bidirectional
+		(pin "ISENSE_R_CTL" output
+			(at 185.42 38.1 0)
+			(uuid "1106f608-4644-4ef0-80ed-52a285eac4be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USB_D+" bidirectional
+			(at 149.86 101.6 270)
+			(uuid "d59db8ae-aa64-49d3-9887-79d75d65f332")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "USB_D-" bidirectional
 			(at 147.32 101.6 270)
-			(uuid "243a7801-e660-4e61-8b55-ba2eb26752f9")
+			(uuid "0ad7a019-a7e9-47c7-b6ba-d4520ff18e98")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -425,9 +303,9 @@
 				(justify left top)
 			)
 		)
-		(pin "USB_DM" bidirectional
+		(pin "USB_D-" bidirectional
 			(at 147.32 125.73 90)
-			(uuid "9e555516-d173-437b-b744-1c89b8d5f620")
+			(uuid "eb11fe32-b319-4e79-8f6e-8a11b6e2eced")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -435,9 +313,9 @@
 				(justify right)
 			)
 		)
-		(pin "USB_DP" bidirectional
+		(pin "USB_D+" bidirectional
 			(at 149.86 125.73 90)
-			(uuid "6471c6ab-e315-48be-900d-a1259ef9fa71")
+			(uuid "5fffcb55-c4c1-48a1-81c1-e1f84a353024")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -449,6 +327,190 @@
 			(project "curve-tracer"
 				(path "/d99b2e85-2921-4d86-8f40-f6a8ee203763"
 					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 229.87 53.975)
+		(size 16.51 31.75)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "51d13c9b-907c-40bb-9e8d-5b5e2ebf7e43")
+		(property "Sheetname" "DUT interface"
+			(at 229.87 53.2634 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "dut_interface.kicad_sch"
+			(at 229.87 86.3096 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BIAS_DUT" input
+			(at 229.87 68.58 180)
+			(uuid "75afa713-52b8-4724-970c-abd9fa234760")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWEEP_DUT" input
+			(at 229.87 62.23 180)
+			(uuid "f53830de-f1a0-41bc-9318-ced339949d32")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "curve-tracer"
+				(path "/d99b2e85-2921-4d86-8f40-f6a8ee203763"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 195.58 27.94)
+		(size 26.67 73.66)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "cd690eaa-7001-43ea-bc25-5db83ab50e32")
+		(property "Sheetname" "Analog"
+			(at 195.58 27.2284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "analog.kicad_sch"
+			(at 195.58 102.1846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "BIAS_CTL" input
+			(at 195.58 35.56 180)
+			(uuid "3ca13a6d-cba7-4ee0-a3cb-8e8ee8248929")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VSENSE" output
+			(at 195.58 49.53 180)
+			(uuid "6dd1f73d-ae0d-40dc-b50e-5e6ed5e940f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISENSE_N" output
+			(at 195.58 46.99 180)
+			(uuid "959d5c5c-cf46-4a94-95da-86b4f9604864")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "ISENSE_P" output
+			(at 195.58 44.45 180)
+			(uuid "16e19f0a-2b97-418f-a752-cc3bed894fd9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BIAS_DUT" output
+			(at 222.25 68.58 0)
+			(uuid "460703ab-d986-463d-8516-e38666fac451")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SWEEP_CTL" input
+			(at 195.58 33.02 180)
+			(uuid "f62c50de-7252-4da4-a2a9-72199642a5b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWEEP_DUT" output
+			(at 222.25 62.23 0)
+			(uuid "29612e05-610b-49ca-a6a9-b99093b559e2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "ISENSE_R_CTL" input
+			(at 195.58 38.1 180)
+			(uuid "1190d470-c8e7-4e4a-823e-36736d617628")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "curve-tracer"
+				(path "/d99b2e85-2921-4d86-8f40-f6a8ee203763"
+					(page "5")
 				)
 			)
 		)
