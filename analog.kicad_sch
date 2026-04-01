@@ -2741,7 +2741,6 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1fe58af9-87a5-460b-b549-a9b457ce67c8")
 		(property "Reference" "R17"
 			(at 165.1 55.88 90)
@@ -3318,7 +3317,7 @@
 		(at 88.9 119.38 0)
 		(unit 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp no)
 		(fields_autoplaced yes)

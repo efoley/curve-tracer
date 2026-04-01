@@ -2716,7 +2716,7 @@
 	)
 	(text "TODO EDF: presumably this should be PI topology?"
 		(exclude_from_sim no)
-		(at 215.138 49.53 0)
+		(at 201.168 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2731,7 +2731,7 @@
 		(uuid "02c1f25f-fac3-4969-8a35-a86af9eaeba2")
 	)
 	(junction
-		(at 182.88 44.45)
+		(at 168.91 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ca05b51-74f4-477b-aba2-beff023e038b")
@@ -2749,7 +2749,7 @@
 		(uuid "358d8af0-fd15-4e39-b0f7-c53fa725f742")
 	)
 	(junction
-		(at 170.18 44.45)
+		(at 156.21 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "43845311-daf2-465b-bda6-8a3463ab3a85")
@@ -2759,12 +2759,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "478f31b0-fd03-42a6-8e9b-65ebd3561ed0")
-	)
-	(junction
-		(at 157.48 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4f2803a9-b663-40dd-be46-7ea1bc0c0363")
 	)
 	(junction
 		(at 144.78 59.69)
@@ -2785,13 +2779,19 @@
 		(uuid "6722db18-6004-4b92-a369-ef1b5cad57b2")
 	)
 	(junction
+		(at 152.4 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "79b42f8a-f569-4b1a-a215-89318b2ed4ba")
+	)
+	(junction
 		(at 148.59 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a1b257e4-a879-4cf3-b130-c57a7a979bcc")
 	)
 	(junction
-		(at 176.53 52.07)
+		(at 162.56 52.07)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b6264484-0e4d-46b9-bcea-b33c08791f2d")
@@ -2966,6 +2966,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 44.45) (xy 156.21 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b812885-9094-4463-839d-e0d865cf7ac1")
+	)
+	(wire
+		(pts
 			(xy 120.65 30.48) (xy 133.35 30.48)
 		)
 		(stroke
@@ -3003,16 +3013,6 @@
 			(type default)
 		)
 		(uuid "1f8c20a6-6598-45cf-ac7d-5485e895b23d")
-	)
-	(wire
-		(pts
-			(xy 157.48 44.45) (xy 152.4 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "26537d27-bb6e-4b56-98ae-e12444283311")
 	)
 	(wire
 		(pts
@@ -3056,7 +3056,7 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 44.45) (xy 180.34 44.45)
+			(xy 168.91 44.45) (xy 166.37 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3106,7 +3106,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 44.45) (xy 172.72 44.45)
+			(xy 156.21 44.45) (xy 158.75 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3186,16 +3186,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 44.45) (xy 170.18 44.45)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9663c546-04fb-4fc7-b903-818d769dba4c")
-	)
-	(wire
-		(pts
 			(xy 147.32 59.69) (xy 149.86 59.69)
 		)
 		(stroke
@@ -3236,7 +3226,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 52.07) (xy 176.53 52.07)
+			(xy 156.21 52.07) (xy 162.56 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3256,7 +3246,7 @@
 	)
 	(wire
 		(pts
-			(xy 176.53 52.07) (xy 182.88 52.07)
+			(xy 162.56 52.07) (xy 168.91 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3266,7 +3256,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 39.37) (xy 209.55 44.45)
+			(xy 195.58 44.45) (xy 195.58 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3306,7 +3296,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 44.45) (xy 182.88 44.45)
+			(xy 195.58 44.45) (xy 168.91 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3817,7 +3807,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 182.88 48.26 0)
+		(at 168.91 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3826,7 +3816,7 @@
 		(fields_autoplaced yes)
 		(uuid "1701cd4f-59a2-4748-a004-f39ae66a7f13")
 		(property "Reference" "C8"
-			(at 186.69 46.9899 0)
+			(at 172.72 46.9899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3835,7 +3825,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 186.69 49.5299 0)
+			(at 172.72 49.5299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3844,7 +3834,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 183.8452 52.07 0)
+			(at 169.8752 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3853,7 +3843,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 182.88 48.26 0)
+			(at 168.91 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3862,7 +3852,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 182.88 48.26 0)
+			(at 168.91 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4019,7 +4009,7 @@
 	)
 	(symbol
 		(lib_id "power:PWR_FLAG")
-		(at 157.48 44.45 0)
+		(at 152.4 44.45 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4028,7 +4018,7 @@
 		(fields_autoplaced yes)
 		(uuid "3d9d889a-a69e-4a24-b631-ccc97661f065")
 		(property "Reference" "#FLG01"
-			(at 157.48 42.545 0)
+			(at 152.4 42.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4037,7 +4027,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 157.48 39.37 0)
+			(at 152.4 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4045,7 +4035,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 44.45 0)
+			(at 152.4 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4054,7 +4044,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 157.48 44.45 0)
+			(at 152.4 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4063,7 +4053,7 @@
 			)
 		)
 		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 157.48 44.45 0)
+			(at 152.4 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4290,7 +4280,7 @@
 	)
 	(symbol
 		(lib_id "Device:FerriteBead")
-		(at 176.53 44.45 90)
+		(at 162.56 44.45 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4298,7 +4288,7 @@
 		(dnp no)
 		(uuid "5a690662-e610-493b-9083-e9f8881c3784")
 		(property "Reference" "FB1"
-			(at 176.4792 36.83 90)
+			(at 162.5092 36.83 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4306,7 +4296,7 @@
 			)
 		)
 		(property "Value" "600Ω@100MHz"
-			(at 176.4792 39.37 90)
+			(at 162.5092 39.37 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4314,7 +4304,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
-			(at 176.53 46.228 90)
+			(at 162.56 46.228 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4323,7 +4313,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 176.53 44.45 0)
+			(at 162.56 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4332,7 +4322,7 @@
 			)
 		)
 		(property "Description" "Ferrite bead"
-			(at 176.53 44.45 0)
+			(at 162.56 44.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4492,8 +4482,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 170.18 48.26 0)
-		(mirror y)
+		(at 156.21 48.26 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4501,7 +4490,7 @@
 		(dnp no)
 		(uuid "6fc36182-abcb-4f54-9154-bcf1b4138d67")
 		(property "Reference" "C7"
-			(at 166.37 46.9899 0)
+			(at 160.02 46.9899 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4510,7 +4499,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 166.37 49.5299 0)
+			(at 160.02 49.5299 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4519,7 +4508,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 169.2148 52.07 0)
+			(at 157.1752 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4528,7 +4517,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 170.18 48.26 0)
+			(at 156.21 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4537,7 +4526,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 170.18 48.26 0)
+			(at 156.21 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4628,7 +4617,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 209.55 39.37 0)
+		(at 195.58 39.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -4637,7 +4626,7 @@
 		(fields_autoplaced yes)
 		(uuid "73ee2c84-9b7e-423e-a62d-40a5f79708b0")
 		(property "Reference" "#PWR012"
-			(at 209.55 43.18 0)
+			(at 195.58 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4646,7 +4635,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 209.55 34.29 0)
+			(at 195.58 34.29 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4654,7 +4643,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 39.37 0)
+			(at 195.58 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4663,7 +4652,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 39.37 0)
+			(at 195.58 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4672,7 +4661,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 209.55 39.37 0)
+			(at 195.58 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5958,7 +5947,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 176.53 52.07 0)
+		(at 162.56 52.07 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5967,7 +5956,7 @@
 		(fields_autoplaced yes)
 		(uuid "f3b98b18-c494-43fa-8ffa-1a9d7155554a")
 		(property "Reference" "#PWR010"
-			(at 176.53 58.42 0)
+			(at 162.56 58.42 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5976,7 +5965,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 176.53 57.15 0)
+			(at 162.56 57.15 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5984,7 +5973,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 52.07 0)
+			(at 162.56 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5993,7 +5982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 52.07 0)
+			(at 162.56 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6002,7 +5991,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 176.53 52.07 0)
+			(at 162.56 52.07 0)
 			(effects
 				(font
 					(size 1.27 1.27)
